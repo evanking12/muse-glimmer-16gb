@@ -1,0 +1,17 @@
+{
+  "model": "muse15",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Implement binary search for the first index at least x in sorted Python integers. Include edge case tests.\nUse the input limits to determine the required time and space complexity. Choose an algorithm and data structures that meet those limits. Look for a small input that would break your proposed solution. If you find one, revise the approach before coding."
+    }
+  ],
+  "reasoning_effort": "medium",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 64,
+  "min_p": 0.0,
+  "max_tokens": 4096,
+  "seed": 20261210,
+  "cache_prompt": false
+}

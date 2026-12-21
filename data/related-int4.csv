@@ -1,0 +1,6 @@
+phase,reference,trial,task,n,ref_pass,trial_pass,both,neither,gained,lost,changed_text,delta_pp,ci_low,ci_high
+quick,anchor49,u2xxs-d8,all,64,59,60,59,4,1,0,31,1.562,0.0,4.688
+quick,anchor49,u2xxs-d8,gsm8k,16,15,15,15,1,0,0,14,0.0,0.0,0.0
+quick,anchor49,u2xxs-d8,cruxeval,16,15,15,15,1,0,0,1,0.0,0.0,0.0
+quick,anchor49,u2xxs-d8,ifeval,16,13,14,13,2,1,0,16,6.25,0.0,18.75
+quick,anchor49,u2xxs-d8,lookup,16,16,16,16,0,0,0,0,0.0,0.0,0.0

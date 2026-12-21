@@ -1,0 +1,2 @@
+quant,draft,context,batch,microbatch,seed,prompt_tokens,output_tokens,cache_tokens,prompt_sha256,prefill_ms,decode_ms,prefill_tps,decode_tps,draft_guesses,accepted,request_s
+xs,stock,131072,512,128,20261210,31949,256,0,6729640c3e1b08388b38051387466dac4adf5d185b1a6f2796f1c1a9d2b834d5,18375.717,2253.455,1738.65,113.16,503,196,20.6414

@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-21",
+  "platform": "Ubuntu 26.04 x86-64",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "gpus": 1,
+  "reported_mib": 16376,
+  "driver": "595.112.07",
+  "cuda_toolkit": "13.5",
+  "compiler": "GCC 15.2.0",
+  "cpu": "AMD Ryzen 7 9800X3D",
+  "ram_gb": 32,
+  "engine": "ggml-org/llama.cpp",
+  "revision": "e09483ccbf39153b8b8825586cb5d0bf7006d7dc",
+  "engine_modifications": false,
+  "cuda_arch": "89-real",
+  "graphs_built": true,
+  "backend": "CUDA",
+  "context_tokens": 131072,
+  "microbatch": 128,
+  "batch": 2048,
+  "concurrency": 1,
+  "slot_count": 1,
+  "flash_attention": true,
+  "kv": {
+    "global_kv": "q4_1",
+    "sliding": "f16",
+    "draft": "f16"
+  },
+  "draft": {
+    "profile": "stock",
+    "max_tokens": 15,
+    "p_min": 0.35
+  },
+  "sampling": {
+    "seed": 20261210,
+    "temperature": 0,
+    "reasoning_effort": "medium",
+    "ignore_eos": true,
+    "output_tokens": 256,
+    "cache_prompt": false
+  },
+  "warmup": {
+    "prompt_tokens": 512,
+    "generated_tokens": 32
+  },
+  "memory_sampling": "nvidia-smi, 500 ms, entire GPU including desktop activity",
+  "sessions": [
+    {
+      "target": "xxs",
+      "draft": "stock",
+      "batch": 2048,
+      "target_layers_on_gpu": 53,
+      "draft_layers_on_gpu": 6,
+      "target_allocation_mib": 9679.4,
+      "draft_allocation_mib": 1784.23,
+      "dflash_feature_path": "device buffer",
+      "device_feature_buffer_mib": 260.0,
+      "cuda_allocation_error": false,
+      "min_free_mib": 648.0,
+      "samples": 262
+    },
+    {
+      "target": "xs",
+      "draft": "stock",
+      "batch": 2048,
+      "target_layers_on_gpu": 53,
+      "draft_layers_on_gpu": 6,
+      "target_allocation_mib": 10411.56,
+      "draft_allocation_mib": 1784.23,
+      "dflash_feature_path": "host copies",
+      "device_feature_buffer_mib": 0,
+      "cuda_allocation_error": true,
+      "min_free_mib": 141.0,
+      "samples": 293
+    },
+    {
+      "target": "xs",
+      "draft": "off",
+      "batch": 2048,
+      "target_layers_on_gpu": 53,
+      "draft_layers_on_gpu": 0,
+      "target_allocation_mib": 10411.56,
+      "draft_allocation_mib": 0,
+      "dflash_feature_path": "off",
+      "device_feature_buffer_mib": 0,
+      "cuda_allocation_error": false,
+      "min_free_mib": 1371.0,
+      "samples": 291
+    },
+    {
+      "target": "xxs",
+      "draft": "off",
+      "batch": 2048,
+      "target_layers_on_gpu": 53,
+      "draft_layers_on_gpu": 0,
+      "target_allocation_mib": 9679.4,
+      "draft_allocation_mib": 0,
+      "dflash_feature_path": "off",
+      "device_feature_buffer_mib": 0,
+      "cuda_allocation_error": false,
+      "min_free_mib": 2139.0,
+      "samples": 307
+    },
+    {
+      "target": "xs",
+      "draft": "stock",
+      "batch": 512,
+      "target_layers_on_gpu": 53,
+      "draft_layers_on_gpu": 6,
+      "target_allocation_mib": 10411.56,
+      "draft_allocation_mib": 1784.23,
+      "dflash_feature_path": "device buffer",
+      "device_feature_buffer_mib": 65.0,
+      "cuda_allocation_error": false,
+      "min_free_mib": 532.0,
+      "samples": 76
+    }
+  ]
+}
